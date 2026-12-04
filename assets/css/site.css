@@ -46,7 +46,7 @@ h1, h2, h3, h4 { color: var(--ink); line-height: 1.2; margin: 0; }
 
 /* ---------- Başlıq ---------- */
 .hdr { position: sticky; top: 0; z-index: 50; background: rgba(255, 255, 255, .97); border-bottom: 1px solid var(--line); }
-.hdr__in { display: flex; align-items: center; gap: 28px; height: 78px; }
+.hdr__in { display: flex; align-items: center; gap: 22px; height: 78px; }
 .hdr__logo { flex: none; }
 .hdr__logo img { height: 44px; width: auto; }
 .hdr__logo b { color: var(--navy); font-size: 18px; }
@@ -64,7 +64,7 @@ h1, h2, h3, h4 { color: var(--ink); line-height: 1.2; margin: 0; }
 .menu__sub a:hover, .menu__sub .is-active a { background: var(--soft); color: var(--ink); }
 .nav__cta-m { display: none; }
 .hdr__end { flex: none; margin-left: auto; display: flex; align-items: center; gap: 12px; }
-.hdr__lang { font-size: 13px; font-weight: 600; color: var(--muted); padding: 6px 8px; }
+
 .hdr__burger { display: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 10px; background: #fff; cursor: pointer; position: relative; }
 .hdr__burger span { position: absolute; left: 12px; right: 12px; height: 2px; background: var(--ink); border-radius: 2px; transition: .2s; }
 .hdr__burger span:first-child { top: 16px; }
@@ -246,7 +246,7 @@ a.card:hover { border-color: #c5d3df; transform: translateY(-2px); color: var(--
 body.lb-open { overflow: hidden; }
 
 /* ---------- Responsiv ---------- */
-@media (max-width: 1140px) {
+@media (max-width: 1500px) {
   .hdr__cta { display: none; }
   .menu > li > a { padding: 10px 9px; font-size: 14px; }
 }
@@ -307,3 +307,7 @@ body.lb-open { overflow: hidden; }
   .lb__nav { top: auto !important; bottom: 12px; transform: none !important; }
 }
 .hero--photo .cd--hero { background: rgba(13, 42, 69, .6); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.langs { display: flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid var(--line); border-radius: 9px; }
+.langs a { padding: 5px 9px; border-radius: 6px; font-size: 13px; font-weight: 600; color: var(--muted); line-height: 1; }
+.langs a:hover { color: var(--ink); }
+.langs a.is-active { background: var(--navy); color: #fff; }
