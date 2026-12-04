@@ -17,6 +17,17 @@
     b.addEventListener('click', function () { b.parentNode.classList.toggle('is-sub-open'); });
   });
 
+  /* Əsas hissənin fon şəkilləri növbə ilə dəyişir */
+  $$('[data-hero-bg]').forEach(function (bg) {
+    var imgs = $$('img', bg), cur = 0;
+    if (imgs.length < 2) return;
+    setInterval(function () {
+      imgs[cur].classList.remove('is-active');
+      cur = (cur + 1) % imgs.length;
+      imgs[cur].classList.add('is-active');
+    }, 6000);
+  });
+
   /* Geri sayım */
   $$('[data-countdown]').forEach(function (cd) {
     var t = Date.parse(cd.getAttribute('data-countdown'));
