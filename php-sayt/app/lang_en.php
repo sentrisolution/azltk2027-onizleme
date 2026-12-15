@@ -1,0 +1,33 @@
+<?php
+/** Şablondakı sabit yazıların ingiliscə qarşılığı */
+defined('ROOT') || exit;
+return [
+    'gün' => 'days',
+    'saat' => 'hours',
+    'dəqiqə' => 'minutes',
+    'saniyə' => 'seconds',
+    'Konqres başladı. Hamınızı gözləyirik!' => 'The congress has started. We look forward to seeing you!',
+    'Konqresə qalan müddət' => 'Time left until the congress',
+    'Əhəmiyyətli tarixlər' => 'Important dates',
+    'Hörmətli həmkarlar!' => 'Dear colleagues!',
+    'Məktubu tam oxu' => 'Read the full letter',
+    'Konqres haqqında' => 'About the congress',
+    'Elmi proqramdan' => 'From the scientific programme',
+    'Konqres çərçivəsində keçiriləcək simpozium və kurslar. Böyütmək üçün üzərinə klikləyin.' => 'Symposia and courses held within the congress. Click an image to enlarge it.',
+    'Faydalı materiallar' => 'Useful materials',
+    'Keçid' => 'Open link',
+    'Ətraflı' => 'Learn more',
+    'Əsas menyu' => 'Main menu',
+    'Alt menyu' => 'Submenu',
+    'Menyu' => 'Menu',
+    'Dil' => 'Language',
+    'Naviqasiya' => 'Breadcrumb',
+    'Ana səhifə' => 'Home',
+    'Bütün hüquqlar qorunur' => 'All rights reserved',
+    'Bağla' => 'Close',
+    'Əvvəlki' => 'Previous',
+    'Növbəti' => 'Next',
+    'Səhifə tapılmadı' => 'Page not found',
+    'Axtardığınız səhifə mövcud deyil və ya köçürülüb.' => 'The page you are looking for does not exist or has been moved.',
+    'Ana səhifəyə qayıt' => 'Back to home page',
+];
